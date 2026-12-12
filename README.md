@@ -36,7 +36,7 @@
 ## 🪪 Hunter License
 
 <p align="center">
-  <img src="./hunter_license.svg" width="860" alt="Hunter License — Ananya Singh" />
+  <img src="./hunter_license.svg" width="100%" alt="Hunter License — Ananya Singh" />
 </p>
 
 ---

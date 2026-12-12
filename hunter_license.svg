@@ -1,162 +1,167 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 580" width="920" height="580">
-  <defs>
-    <linearGradient id="cg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#d4d4d4"/>
-      <stop offset="100%" style="stop-color:#b8b8b8"/>
-    </linearGradient>
-    <linearGradient id="sb" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#b8d4e8"/>
-      <stop offset="100%" style="stop-color:#9ec4de"/>
-    </linearGradient>
-    <filter id="cs">
-      <feDropShadow dx="5" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.7"/>
-    </filter>
-    <clipPath id="pc">
-      <rect x="0" y="0" width="90" height="82" rx="3"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Hunter License - Ananya Singh">
+<style>
+  .lbl { font: 700 10px 'Courier New', monospace; fill: #1b2a35; }
+  .val { font: 700 10.5px 'Courier New', monospace; fill: #111; }
+  .sk { font: 900 11px 'Arial Black', 'Segoe UI', sans-serif; fill: #111; }
+  .mono { font-family: 'Courier New', monospace; }
+  .float1 { animation: float 6s ease-in-out infinite; }
+  .float2 { animation: float 6s ease-in-out -3s infinite; }
+  .gloss { animation: gloss 5s ease-in-out infinite; }
+  .holo { animation: holo 3.5s linear infinite; }
+  .spin { transform-box: fill-box; transform-origin: center; animation: spin 8s linear infinite; }
+  .orb1 { animation: drift1 14s ease-in-out infinite; }
+  .orb2 { animation: drift2 18s ease-in-out infinite; }
+  .orb3 { animation: drift3 16s ease-in-out infinite; }
+  .grid { animation: grid 12s linear infinite; }
+  .tick { stroke-dasharray: 20; stroke-dashoffset: 20; animation: tick .5s ease-out forwards; }
+  .pulse { animation: pulse 2s ease-in-out infinite; }
+  .scan { animation: scan 3s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  @keyframes gloss { 0% { transform: translateX(0); } 60%,100% { transform: translateX(760px); } }
+  @keyframes holo { from { transform: translateX(-400px); } to { transform: translateX(400px); } }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes drift1 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(260px,120px); } }
+  @keyframes drift2 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-300px,-80px); } }
+  @keyframes drift3 { 0%,100% { transform: translate(0,0); } 50% { transform: translate(120px,-160px); } }
+  @keyframes grid { from { transform: translate(0,0); } to { transform: translate(40px,40px); } }
+  @keyframes tick { to { stroke-dashoffset: 0; } }
+  @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+  @keyframes scan { 0%,100% { transform: translateY(0); opacity: .0; } 10%,90% { opacity: .9; } 50% { transform: translateY(36px); } }
+</style>
+<defs>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f2f2f2"/><stop offset=".45" stop-color="#cfcfcf"/><stop offset="1" stop-color="#a9a9a9"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#cfe3f1"/><stop offset=".5" stop-color="#b3d1e6"/><stop offset="1" stop-color="#8fb9d6"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f6e3a1"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#8d6b22"/>
+  </linearGradient>
+  <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff4d6d" stop-opacity="0"/><stop offset=".2" stop-color="#ffb347" stop-opacity=".55"/>
+    <stop offset=".4" stop-color="#7cf29c" stop-opacity=".55"/><stop offset=".6" stop-color="#5cc8ff" stop-opacity=".55"/>
+    <stop offset=".8" stop-color="#c77dff" stop-opacity=".55"/><stop offset="1" stop-color="#ff4d6d" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="seal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff9ad5"/><stop offset=".25" stop-color="#ffe08a"/><stop offset=".5" stop-color="#9ff5c1"/>
+    <stop offset=".75" stop-color="#8ad4ff"/><stop offset="1" stop-color="#d1a3ff"/>
+  </linearGradient>
+  <linearGradient id="glossg" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="stripe" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0d0d0d"/><stop offset=".5" stop-color="#262626"/><stop offset="1" stop-color="#0d0d0d"/>
+  </linearGradient>
+  <radialGradient id="aura1"><stop offset="0" stop-color="#5a5a5a" stop-opacity=".55"/><stop offset="1" stop-color="#5a5a5a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="aura2"><stop offset="0" stop-color="#7a1414" stop-opacity=".45"/><stop offset="1" stop-color="#7a1414" stop-opacity="0"/></radialGradient>
+  <radialGradient id="aura3"><stop offset="0" stop-color="#2d4a5e" stop-opacity=".5"/><stop offset="1" stop-color="#2d4a5e" stop-opacity="0"/></radialGradient>
+  <pattern id="guil" width="24" height="12" patternUnits="userSpaceOnUse">
+    <path d="M0 6 Q6 0 12 6 T24 6" fill="none" stroke="#000" stroke-opacity=".07" stroke-width=".8"/>
+    <path d="M0 9 Q6 3 12 9 T24 9" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width=".6"/>
+  </pattern>
+  <pattern id="gridp" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0 H0 V40" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+  </pattern>
+  <pattern id="sig" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="8" height="8" fill="#f4f4f4"/><rect width="4" height="8" fill="#e3ecf3"/>
+  </pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".75"/>
+  </filter>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  <clipPath id="bgclip"><rect width="960" height="640" rx="20"/></clipPath>
+  <clipPath id="card"><rect width="420" height="560" rx="22"/></clipPath>
+  <clipPath id="panel"><rect x="14" y="66" width="392" height="170" rx="8"/></clipPath>
+  <clipPath id="photo"><rect x="24" y="252" width="82" height="90" rx="4"/></clipPath>
+</defs>
 
-  <!-- FRONT CARD -->
-  <rect x="16" y="16" width="408" height="548" rx="18" fill="#000" opacity="0.4" filter="url(#cs)"/>
-  <rect x="12" y="12" width="408" height="548" rx="18" fill="url(#cg)"/>
-  <rect x="12" y="12" width="408" height="548" rx="18" fill="none" stroke="#111" stroke-width="10"/>
-  <rect x="22" y="22" width="388" height="528" rx="12" fill="none" stroke="#fff" stroke-width="3"/>
-  <rect x="26" y="26" width="380" height="520" rx="10" fill="none" stroke="#222" stroke-width="1.5"/>
-
-  <!-- Header -->
-  <rect x="12" y="12" width="408" height="48" rx="18" fill="#111"/>
-  <rect x="12" y="40" width="408" height="20" fill="#111"/>
-  <g transform="translate(22,14)">
-    <line x1="0" y1="2" x2="24" y2="32" stroke="white" stroke-width="5" stroke-linecap="square"/>
-    <line x1="24" y1="2" x2="0" y2="32" stroke="white" stroke-width="5" stroke-linecap="square"/>
-    <polygon points="12,7 19,17 12,27 5,17" fill="#AA1111"/>
-    <polygon points="12,11 17,17 12,23 7,17" fill="#DD2222"/>
+<!-- moving background -->
+<g clip-path="url(#bgclip)">
+  <rect width="960" height="640" fill="#0b0b0b"/>
+  <g class="grid"><rect x="-40" y="-40" width="1040" height="720" fill="url(#gridp)"/></g>
+  <g filter="url(#blur)">
+    <circle class="orb1" cx="160" cy="140" r="170" fill="url(#aura1)"/>
+    <circle class="orb2" cx="800" cy="480" r="200" fill="url(#aura2)"/>
+    <circle class="orb3" cx="520" cy="560" r="160" fill="url(#aura3)"/>
   </g>
-  <text x="216" y="28" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="bold" fill="#fff" letter-spacing="3">HUNTER ASSOCIATION</text>
-  <text x="216" y="42" text-anchor="middle" font-family="Courier New,monospace" font-size="7.5" fill="#888" letter-spacing="2">OFFICIAL MEMBERSHIP CARD</text>
-  <g transform="translate(374,14)">
-    <line x1="0" y1="2" x2="24" y2="32" stroke="white" stroke-width="5" stroke-linecap="square"/>
-    <line x1="24" y1="2" x2="0" y2="32" stroke="white" stroke-width="5" stroke-linecap="square"/>
-    <polygon points="12,7 19,17 12,27 5,17" fill="#AA1111"/>
-    <polygon points="12,11 17,17 12,23 7,17" fill="#DD2222"/>
+  <rect width="960" height="640" rx="20" fill="none" stroke="#2a2a2a"/>
+</g>
+
+<!-- FRONT -->
+<g class="float1"><g transform="translate(40 40)">
+  <rect width="420" height="560" rx="22" fill="#000" filter="url(#shadow)"/>
+  <g clip-path="url(#card)">
+    <rect width="420" height="560" fill="url(#silver)"/>
+    <rect width="420" height="560" fill="url(#guil)"/>
+    <rect width="420" height="56" fill="#111"/>
+    <g transform="translate(24,12)"><line x1="0" y1="2" x2="22" y2="30" stroke="#fff" stroke-width="4.5"/><line x1="22" y1="2" x2="0" y2="30" stroke="#fff" stroke-width="4.5"/><polygon points="11,7 17,16 11,25 5,16" fill="#AA1111"/><polygon points="11,10 15,16 11,22 7,16" fill="#DD2222"/></g><g transform="translate(374,12)"><line x1="0" y1="2" x2="22" y2="30" stroke="#fff" stroke-width="4.5"/><line x1="22" y1="2" x2="0" y2="30" stroke="#fff" stroke-width="4.5"/><polygon points="11,7 17,16 11,25 5,16" fill="#AA1111"/><polygon points="11,10 15,16 11,22 7,16" fill="#DD2222"/></g>
+    <text x="210" y="29" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#fff" letter-spacing="3.5">HUNTER ASSOCIATION</text>
+    <text x="210" y="44" text-anchor="middle" class="mono" font-size="7.5" fill="#8a8a8a" letter-spacing="2.5">OFFICIAL MEMBERSHIP CARD</text>
+
+    <rect x="14" y="66" width="392" height="170" rx="8" fill="#efefef" stroke="#111" stroke-width="2.5"/>
+    <rect x="14" y="66" width="392" height="170" rx="8" fill="url(#guil)"/>
+    <line x1="73.7" y1="82.0" x2="170.3" y2="220.0" stroke="#111" stroke-width="20.7" stroke-linecap="square"/><line x1="170.3" y1="82.0" x2="73.7" y2="220.0" stroke="#111" stroke-width="20.7" stroke-linecap="square"/><polygon points="122,108.2 135.8,151 122,193.8 108.2,151" fill="#AA1111"/><polygon points="122,122.0 131.0,151 122,180.0 113.0,151" fill="#DD2222"/><line x1="249.7" y1="82.0" x2="346.3" y2="220.0" stroke="#111" stroke-width="20.7" stroke-linecap="square"/><line x1="346.3" y1="82.0" x2="249.7" y2="220.0" stroke="#111" stroke-width="20.7" stroke-linecap="square"/><polygon points="298,108.2 311.8,151 298,193.8 284.2,151" fill="#AA1111"/><polygon points="298,122.0 307.0,151 298,180.0 289.0,151" fill="#DD2222"/>
+    <g clip-path="url(#panel)"><rect class="holo" x="60" y="66" width="300" height="170" fill="url(#rainbow)" opacity=".7" style="mix-blend-mode:multiply"/></g>
+    <g transform="translate(372 206)"><circle r="21" fill="url(#seal)" class="spin" opacity=".9"/><circle r="21" fill="none" stroke="#fff" stroke-opacity=".7" stroke-dasharray="2 2"/>
+      <text y="3" text-anchor="middle" class="mono" font-size="7" font-weight="bold" fill="#333">HA</text></g>
+
+    <rect x="14" y="244" width="392" height="106" rx="6" fill="#111"/>
+    <rect x="22" y="250" width="86" height="94" rx="5" fill="#2a2a2a" stroke="#666" stroke-width="1"/>
+    <image x="24" y="252" width="82" height="90" clip-path="url(#photo)" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/wAALCAC0AKQBAREA/8QAHQAAAQQDAQEAAAAAAAAAAAAAAAIDBAUBBgcICf/EADwQAAIBAwIDBQUHAQgDAQAAAAECAwAEEQUhEjFBBhMiUWEHMnGBsRRCUpGhwfByCBUWIyQz0eFikrLx/9oACAEBAAA/APSNFFFFFFRZtQgiZkUmWRRkqm+PieQ+davq/tE0fS5zDLqMHedUiHelfjg0rSu2+m6uStpqZaQfdli4Pp0rYrbUVkVe88LciCRsfKpqurrlTkVmiiiiiiiiiiiiisMwRCzEBQMknpWu9oe0VvpWnG6u5GijYHu4l2eX4noP1ri3aftnqOtloi/2ayz4LaHwrj1x73zrVC++Bt6DYU5BeT2syzQSGORNwwqZ/esphjPev3qcpA5Dg+YOa3XsX7U7vSZo7PWXa6sScd+RmSL1OPeH6j1rttrcw3ltHPBIskcihlZDkMCMgg9RTtFFFFFFFFFFFIkmSMgMdz0Ayapu0Orx2OmtJMWhiyA3Iu2/ugeZrh3aXXLrWL+S4uJGJY+FOLIQeQrWpjkE1FLYNAOAaSzHpSo5MEV0D2dduJtBvI9Ou5yNNlbw5ORCx9Pwk8x0O/nXeYZknjEkbBlYZBHWl0UUUUUUUUUVAu7p44MshjU83O+PkK5D2s1x9Qu3UYEUeVUA5wOXPqT+mK0efdmOBzx8ahSLkknlzqNwH3iME8hQYmK7VHfjU4xWUbO4p9HxuK7p7MO1h1LSRZzyD7RbEI/FsWGPC/zxg+o9a6ODkZoooooooooorSO3GrmKJoI5eBVPACDjx8yfXC/qfSuXTx8WcKABjAP71WTQeL3SFA5nr61CuIxw5I2bc/sKZSAyNmpiWwA3FR7uwEinA3qlkjkt5MEHApxHDAMvLqPKrns7rcuha3BfRZYL4ZE/Gh95f55V6W0i/j1CwjkhlEsbqHjkXfiU8j/zVgDms0UUUUUUUiWQRQvI3JFLH5VxXtHqT3Wqd0zF1gyDk83Y8TH8zj4CqqdxChwA55/EmkPblYxxuC7Dib0qjunE8vBHugOc+dOww8I5U/3eBWGRcbkVDubJJkOwrXriFrKc4909KUj4AI+IrsPsg7Qd4j6TKwLREyQHODg+8vqM7+hrsAIIBHI0UUUUUUUVF1QsNIuyhwwhcj/1Nefp737Reks2VyWORzJJO/51H+0yPqCqApGeEAb5Y+VN6pfqqC3EigD/AHGB5+n86VTJqcERxni+FToNSjcjHOmr7UZgOGIYJ61VgzzP/nXD/wBK5NS7ciNgqXDoT0bkazqUPe23EccXmKoo3KjhJ35ir7srrJ0nXLW84ygiccTLzCnY16h0m6N1Yo7+8VBPl8vTINTaKKKKKKKjXw47YxkZVzhh5r1rzZr8n2PVruIkkpKVwRv5f9VWrfmzgklbD3MvhA6xr+2f+qgnimPE+6D1xTbtChwFQHyAJqTZsDMgKZy3CAPPyqdqcciRqO7VC7cOzZI2J/aqf7NIz8+E5/OrOy00tjJZvltT9zowlkjCL3YbPGR5Y+ta1fp3N9IuTkMazbPlip5NtXp32cXxv+ylnKcZa3Rm/q3U/wDzW3UUUUUUUVHvJ4baAyzMAq9DzPoB1NeW9ZuG/va6mZmJLs+TzJO/71r7XREyl2IUsC2Om/OrTT4DLbd2VLhcqSPQ1LGlHIwgzyzUgWJhMZUBn7xTj51P1aCeeF5H2cePZfpUWA20jLjGSMj1q0hSNVGKXIBxAjGAv8+laDrY4dUm+NRIG8Xwr0j7GUkHYVXkz/vyogPRQx/cmug0UUUUUVhmCrk5wPIZrmPtE12a0k7lbuWNn92OIBHI8s+8PljnXHdStmEalgOKQk4HTpWsythjn4VunZFUmso3kIALYJY7EjbH5Crm+eGAsUdOW+NhVVZ3xjuhcLE05VshFGeLHT65qRqGuNczvLwklzsp2xVZwOzcaoEA3Cg7DzxT0F/IG4Gwp5cqnRzFiF555k9a0bVrwz6ncjbhWVlBHkNv2rFrhfGwJC+I4r1j2H0yTR+xem2MyhZooQZMfjbxN+pNX9FFFFFFVOvzzraiG3RmZwclc7D6fmRXJtdsorJWxFm9k8YLNllHUk9B67egO5rQL28SHiXPE2Rj5cv3rUrlgJGA2CnFbp7MdRC3d9p5O8iCZPXGzD8iD8qs+0B/1zDh4ak6ItrZWNzdzyxRKiheOQ9TnYAbnlVNPcxSzM1vbzOhOx4dj8zTP2+SM8P2VmI2wrA0iIvPcjvIu7PPGc1LurtLC2lnY+4pYftXO+9LNlj4mOW+PWrrTpI+NGkAKBhkEZyM16M7CdrmvNJSJ3+0d0AGBYd4meWOjr67HoRtk77FKkyBkOQaXRRRRRVR2jaRdNJjkWLBBZiQPr/Nq4f2r1GR0ZcS92zHJIHHK2eZxyB8vhgVz2+n4SSwA3wADn41SXExJwTlmPEx9TTuj6xLo2s2t/HljbyAlfxLyZfmCa7NeQ2es6atzbSLLFMgeNx1Bqt03s5bd0818hlkQFVVyeAeuORqiu/8uZoo14Y1OygnApuEON+H9KdkdYhxk4PnWqdotXNwRbxt4QcsfP0qgV8tVlZXGCATzreux/aA6XfRksoRmAy2w+B/Pb/8rvuhXhaJZk4CvhLcDbFTybA/mRW0AhgCDkGiiiiitT7bu8diZGbEUeGbPIAb/Mn+c64f2ia8ub7u7icYXYJEvCEHLA8yeXyPlWk6uyQvw7Ajmo3wfw564qheQkknmaZZ62Dsz20uez/+lkDTWLHPAOcZPMr+4rrWi6/Y65p+YplJI3Gd8edRNShsoySIwDnoaoLm5VDhdhWv6lqLTMY42wBtmtevojgN1HOq/PC/oalwuR1wKubK7PDwnxbEHO+R5fD0Ndh9mPaoLbNY3LrwQKFBZieJGbwn4g+E/I8857Jp9yHjCsQCxPCD19BU6iiiitH9oN2h+y2jScIeVQR+LGGPwA239a4rr2oqJTwngbgHevncHG4Hr0z0x+XPdQlaZy2PDnYVX3I7p2XOcdaiM9NvJk5q80O+lhhR4pHR0JGVOK2M67eyoO8fvD5nnUeW7mmGGbAPlUcrUS/IS3ZjsAKpI5Vk8J2NPqSo3p+K4Mbgg1tHZbXbTTNagubtJHt1ysqocHB6j4HBr0t2b1ay1fRLd7IrcRsAFkE3HGCNumcH0ODmtqjLK3duckDIbzpyiisM3CN+XnXMO015DL2v1VJpFLW8EUVui7u7Plmxj+lR8q5hrdqJ72VWAyhYCPOwIzzxz6VpWrWapGZI8YRw5z+E7EfI/WqHU14bhh6D6VWO2OVMs+9T9JuxFMY3OA24rY4pAV86dU5O29Kkkjt4jJM6oo55NaxqWqfbZCse0KnbPNvWoQfDbc6mJODFv0payBlxuKdM3AmAT86stF7TanoN8t7pd9PZXC/fibHF6MOTD0INd97Ce3zTtUEdj2n7vT7vZRdrtBIf/Lqh/MeorsMciTRrJG6ujgMrKcgjzBpVFJkjWWNkcZVhg1zDtaBo3aF3t2NxdXKIZABhlVGyGY4wBvjpnHWuOarqbpfJLIww2W23G+c/Wteu7yW6Y8ESrIoyWX7xH85/nWu3bFmZmOW+lVkmajs2HoD75zip9trE8AwfEB8qkN2juSuEVVPmd6gT3U94/FK7Pjz5CkcQA55rIOSCKkIRgA7DmfWlq5ZwI1NKkmz1oSTanVkx1rfPZ/7WNb7DypAjm+0nOXspW2XzMbfcP6Hy616f7Mds9G7WaFFqmnXIETko8cpCvG45qwzzGR6bg1f1B1a9ks7P/IUPcyHgiU9T5n0AyT8K4R7Vu08dhcf4dsrvvJC4l1Sce9NJtiMt5KMbctwPOuedopDc2VveouUmARmA+9tVZc2UhtGnU4C7ZwcNy2z0NUFxjfI5dBiqyaUsx6AVGY5asJ4mwTgdTWCxrIyVyCKzxPjnWQcZ3yaVGSrZ6daeDknn8hWftB90Hb0oEmfQeVOI9KD05HKVqZHcuqeF2HwYive1aT297S/4a0TVNYXg7+2hFva8RzmaQ7benP1ArybdXcl3C8ru8srOWZicsxJyST1Od6uLa5iFjHbXLMYpV3Ctybocfl9Ki33HHbGRojPbCRU4wpG4GcHng/wGtbvxw3MiE7AkbjY/Kq2VBnK7eeKYI3rOVSE5xltqa4vOscR6HFKDjG6/kaUJlX7v50CXz33zigyE8jQrb06GpxWFL46WrU4JNudfQWvPv9ovXeDUdN0OJ8qB9smGfvHKp+nEfnXDojw3Dp91txQ9+0c6AYxG/Cx8sgDPwH/NWFlqhtrOW2uUV7Z3ZWUAHDbYb5VSX4tgCI3fAJwpwf158qqXYE7HApgsQcUgnzoz51msE7VjmaVyrI5VkGlZ3504rClhqWrZNOceK+hZrxn7V9dOve0XV71WDRpN3EePwJ4R9CfnWpq6sFlyPD0qruJs3EhHJuYpAuXB944OxFZZuKMPgYzjPrUZ8jc9aYO5opNGaxTirtSSd6zmsg7VjO9Oq1Z4vWlo1Ohtq99dqdVGidlNT1InBtbaSRf6gpx+uK8M3sx+2yFiW4icnOcnzqM4fuGQE4B4wahStxMG/EM00xp+IcVn8HP0FPSQBrYgHBGCM+dQBEzE4B2pHdswJXpz86Rt0/KkE70Cnh7mc02QdzWAazxbVgNS1baslt6WrYNOA7V7Y9td8LL2V6iucG5eKAfNwT+gNeOLt/8AVsT+I0lZcEr+LYZqI3+2QRgq31pkmpkKlbJTnHExP7VJTdOE+LP6Go5GJCVGDjf1phlI8aYz19aandXHiXxHemY7dnO2cUqW3khwWXI8xTQbGQDisZ2rCjNBO9YpY8K+tBO9KBpwPtXrn+0ZPInZHSoVbCSX2WHniNsfWvK96MXT486ZPih3pMpzArdWxn9ajHkatWAW2hQcggP51kMQBjl/1SH98kbEk/Wo0uAMgdCajyjMpGdhyp+38OAN8rnepNw3dgYA5Y3quniXAYDBPl8Ki0AkcqKKM0E70oGnAciv/9k=" xlink:href="data:image/jpeg;base64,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"/>
+    <g clip-path="url(#photo)"><rect class="scan" x="24" y="268" width="82" height="2" fill="#7cf29c" opacity=".8"/></g>
+    <g transform="translate(118 256)">
+      <rect width="44" height="34" rx="6" fill="url(#gold)" stroke="#6b5219" stroke-width=".8"/>
+      <path d="M0 11 H14 M0 23 H14 M30 11 H44 M30 23 H44 M14 0 V34 M30 0 V34 M14 17 H30" stroke="#6b5219" stroke-width=".9" fill="none"/>
+    </g>
+    <text x="176" y="268" class="mono" font-size="7.5" fill="#888" letter-spacing="2">LICENSE NO.</text>
+    <text x="176" y="285" class="mono" font-size="14" font-weight="bold" fill="#eee" letter-spacing="1">HA-2025-AIML-0815</text>
+    <circle cx="390" cy="264" r="4" fill="#3fdc7a" class="pulse"/>
+    <g fill="#f2f2f2" opacity=".9"><rect x="118.0" y="300" width="1" height="38"/><rect x="121.5" y="300" width="1" height="38"/><rect x="125.0" y="300" width="2" height="38"/><rect x="130.0" y="300" width="1" height="38"/><rect x="132.5" y="300" width="1.5" height="38"/><rect x="136.0" y="300" width="2" height="38"/><rect x="141.0" y="300" width="1.5" height="38"/><rect x="144.0" y="300" width="2" height="38"/><rect x="149.0" y="300" width="1" height="38"/><rect x="152.5" y="300" width="4" height="38"/><rect x="158.5" y="300" width="2" height="38"/><rect x="162.5" y="300" width="1" height="38"/><rect x="166.0" y="300" width="3" height="38"/><rect x="172.0" y="300" width="2" height="38"/><rect x="176.5" y="300" width="1.5" height="38"/><rect x="180.0" y="300" width="4" height="38"/><rect x="186.0" y="300" width="3" height="38"/><rect x="192.0" y="300" width="4" height="38"/><rect x="197.5" y="300" width="4" height="38"/><rect x="203.5" y="300" width="2" height="38"/><rect x="207.0" y="300" width="1.5" height="38"/><rect x="211.5" y="300" width="1.5" height="38"/><rect x="216.0" y="300" width="3" height="38"/><rect x="220.5" y="300" width="1.5" height="38"/><rect x="225.0" y="300" width="1.5" height="38"/><rect x="228.5" y="300" width="4" height="38"/><rect x="235.5" y="300" width="3" height="38"/><rect x="241.0" y="300" width="1" height="38"/><rect x="244.5" y="300" width="4" height="38"/><rect x="251.5" y="300" width="4" height="38"/><rect x="257.0" y="300" width="3" height="38"/><rect x="262.0" y="300" width="3" height="38"/><rect x="267.5" y="300" width="1.5" height="38"/><rect x="271.5" y="300" width="1.5" height="38"/><rect x="276.0" y="300" width="3" height="38"/><rect x="280.5" y="300" width="4" height="38"/><rect x="286.5" y="300" width="1.5" height="38"/><rect x="290.5" y="300" width="4" height="38"/><rect x="296.0" y="300" width="2" height="38"/><rect x="300.5" y="300" width="1" height="38"/><rect x="304.5" y="300" width="1.5" height="38"/><rect x="307.5" y="300" width="3" height="38"/><rect x="312.5" y="300" width="1" height="38"/><rect x="316.5" y="300" width="2" height="38"/><rect x="320.0" y="300" width="1" height="38"/><rect x="323.0" y="300" width="4" height="38"/><rect x="330.0" y="300" width="2" height="38"/><rect x="335.0" y="300" width="2" height="38"/><rect x="339.5" y="300" width="3" height="38"/><rect x="344.5" y="300" width="2" height="38"/><rect x="348.0" y="300" width="3" height="38"/><rect x="354.0" y="300" width="3" height="38"/><rect x="358.5" y="300" width="1.5" height="38"/><rect x="362.0" y="300" width="1" height="38"/><rect x="365.0" y="300" width="2" height="38"/><rect x="369.0" y="300" width="1" height="38"/><rect x="373.0" y="300" width="3" height="38"/><rect x="377.5" y="300" width="4" height="38"/><rect x="383.0" y="300" width="4" height="38"/><rect x="390.0" y="300" width="1" height="38"/><rect x="392.5" y="300" width="1.5" height="38"/></g>
+
+    <rect x="14" y="356" width="392" height="164" fill="url(#blue)" stroke="#111" stroke-width="2"/>
+    <rect x="14" y="356" width="392" height="164" fill="url(#guil)"/>
+    <rect x="24" y="364" width="372" height="38" rx="3" fill="#fff" stroke="#111" stroke-width="2.5"/>
+    <text x="210" y="391" text-anchor="middle" font-family="'Arial Black',Impact,sans-serif" font-size="21" font-weight="900" fill="#111" letter-spacing="1">Ananya Singh</text>
+    <text x="26" y="424" class="lbl">LICENSE NO.</text><text x="122" y="424" class="val">: HA-2025-AIML-0815</text><text x="26" y="441" class="lbl">NEN TYPE</text><text x="122" y="441" class="val">: Enhancement - Conjuration</text><text x="26" y="458" class="lbl">SPECIALITY</text><text x="122" y="458" class="val">: AI / ML - Computer Vision</text><text x="26" y="475" class="lbl">INSTITUTION</text><text x="122" y="475" class="val">: UPES - B.Tech CSE (AIML)</text><text x="26" y="492" class="lbl">RANK</text><text x="122" y="492" class="val">: ** DOUBLE-STAR HUNTER</text><text x="26" y="509" class="lbl">STATUS</text><text x="122" y="509" class="val">: CERTIFIED - ACTIVE 2025</text>
+
+    <rect y="526" width="420" height="34" fill="#111"/>
+    <text x="210" y="537" text-anchor="middle" class="mono" font-size="6.5" fill="#555" letter-spacing="2.5">ISSUED BY HUNTER ASSOCIATION - NOT TRANSFERABLE - HA-2025</text>
+    <text x="210" y="548" text-anchor="middle" class="mono" font-size="7.5" fill="#8a8a8a" letter-spacing="1.6">HA&lt;&lt;SINGH&lt;&lt;ANANYA&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;0815AIML2025&lt;&lt;&lt;&lt;</text>
+
+    <rect class="gloss" x="-180" y="-100" width="140" height="760" fill="url(#glossg)" style="mix-blend-mode:screen"/>
   </g>
+  <rect width="420" height="560" rx="22" fill="none" stroke="#111" stroke-width="7"/>
+  <rect x="7" y="7" width="406" height="546" rx="16" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/>
+</g></g>
 
-  <!-- Big XX -->
-  <rect x="30" y="60" width="360" height="200" rx="6" fill="#eeeeee" stroke="#111" stroke-width="3"/>
-  <line x1="60" y1="78" x2="175" y2="242" stroke="#111" stroke-width="26" stroke-linecap="square"/>
-  <line x1="175" y1="78" x2="60" y2="242" stroke="#111" stroke-width="26" stroke-linecap="square"/>
-  <polygon points="117,102 147,160 117,218 87,160" fill="#AA1111"/>
-  <polygon points="117,120 137,160 117,200 97,160" fill="#CC2222"/>
-  <line x1="245" y1="78" x2="360" y2="242" stroke="#111" stroke-width="26" stroke-linecap="square"/>
-  <line x1="360" y1="78" x2="245" y2="242" stroke="#111" stroke-width="26" stroke-linecap="square"/>
-  <polygon points="302,102 332,160 302,218 272,160" fill="#AA1111"/>
-  <polygon points="302,120 322,160 302,200 282,160" fill="#CC2222"/>
+<!-- BACK -->
+<g class="float2"><g transform="translate(500 40)">
+  <rect width="420" height="560" rx="22" fill="#000" filter="url(#shadow)"/>
+  <g clip-path="url(#card)">
+    <rect width="420" height="560" fill="url(#blue)"/>
+    <rect width="420" height="560" fill="url(#guil)"/>
+    <rect x="290" width="130" height="560" fill="url(#stripe)"/>
+    <rect x="296" width="6" height="560" fill="#fff" opacity=".04"/>
+    <text transform="translate(360 280) rotate(90)" text-anchor="middle" class="mono" font-size="10" fill="#3a3a3a" letter-spacing="6">HUNTER ASSOCIATION · HA-2025</text>
+    <g transform="translate(355 488)"><circle r="26" fill="url(#seal)" class="spin" opacity=".85"/><circle r="26" fill="none" stroke="#fff" stroke-opacity=".6" stroke-dasharray="2 2"/>
+      <g transform="translate(-11,-16)"><line x1="0" y1="2" x2="22" y2="30" stroke="#fff" stroke-width="4.5"/><line x1="22" y1="2" x2="0" y2="30" stroke="#fff" stroke-width="4.5"/><polygon points="11,7 17,16 11,25 5,16" fill="#AA1111"/><polygon points="11,10 15,16 11,22 7,16" fill="#DD2222"/></g></g>
 
-  <!-- Barcode strip -->
-  <rect x="30" y="265" width="360" height="96" rx="4" fill="#111"/>
+    <text x="146" y="40" text-anchor="middle" class="mono" font-size="9" font-weight="bold" fill="#33505f" letter-spacing="3">CERTIFIED ABILITIES</text>
+    <line x1="18" y1="48" x2="274" y2="48" stroke="#111" stroke-opacity=".35"/>
+    <rect x="18" y="60" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:0.30s" d="M21 68 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="72" class="sk">PYTHON</text><rect x="18" y="87" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:0.42s" d="M21 95 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="99" class="sk">DEEP LEARNING</text><rect x="18" y="114" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:0.54s" d="M21 122 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="126" class="sk">COMPUTER VISION</text><rect x="18" y="141" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:0.66s" d="M21 149 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="153" class="sk">GENERATIVE AI</text><rect x="18" y="168" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:0.78s" d="M21 176 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="180" class="sk">NLP</text><rect x="18" y="195" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:0.90s" d="M21 203 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="207" class="sk">TENSORFLOW - PYTORCH</text><rect x="18" y="222" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:1.02s" d="M21 230 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="234" class="sk">GAN / LSTM / CNN</text><rect x="18" y="249" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:1.14s" d="M21 257 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="261" class="sk">YOLOv5 - OPENCV</text><rect x="18" y="276" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:1.26s" d="M21 284 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="288" class="sk">MLOps - AWS - LLM</text><rect x="18" y="303" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:1.38s" d="M21 311 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="315" class="sk">PYSPARK - SQL</text><rect x="18" y="330" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:1.50s" d="M21 338 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="342" class="sk">DATA SCIENCE</text><rect x="18" y="357" width="15" height="15" rx="2" fill="#fff" fill-opacity=".35" stroke="#111" stroke-width="2.2"/><path class="tick" style="animation-delay:1.62s" d="M21 365 l4 4 l8 -9" fill="none" stroke="#AA1111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="42" y="369" class="sk">STABLE DIFFUSION</text>
 
-  <!-- Photo box - stylized with initials (GitHub blocks external SVG images) -->
-  <rect x="38" y="272" width="90" height="82" rx="3" fill="#2a2a2a" stroke="#555" stroke-width="1.5"/>
-  <rect x="40" y="274" width="86" height="78" rx="2" fill="#1a1a1a"/>
-  <!-- Initials -->
-  <text x="83" y="315" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="bold" fill="#888">AS</text>
-  <text x="83" y="330" text-anchor="middle" font-family="Courier New,monospace" font-size="7" fill="#555">ANANYA SINGH</text>
+    <text x="18" y="404" class="mono" font-size="7" fill="#33505f" letter-spacing="2">HOLDER SIGNATURE</text>
+    <rect x="18" y="410" width="256" height="40" fill="url(#sig)" stroke="#7a95a8" stroke-width="1"/>
+    <text x="34" y="438" font-family="'Brush Script MT','Segoe Script','Lucida Handwriting',cursive" font-size="24" fill="#1d2b44">Ananya Singh</text>
 
-  <!-- Barcode lines -->
-  <rect x="140" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="146" y="275" width="1.5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="150" y="275" width="4" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="157" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="162" y="275" width="5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="170" y="275" width="1.5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="174" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="180" y="275" width="6" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="189" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="194" y="275" width="4" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="201" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="207" y="275" width="5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="215" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="220" y="275" width="4" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="227" y="275" width="1.5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="231" y="275" width="6" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="240" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="246" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="251" y="275" width="5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="259" y="275" width="1.5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="263" y="275" width="4" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="270" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="275" y="275" width="6" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="284" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="290" y="275" width="1.5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="294" y="275" width="5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="302" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="307" y="275" width="4" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="314" y="275" width="1.5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="318" y="275" width="6" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="327" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="333" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="338" y="275" width="4" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="345" y="275" width="1.5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="349" y="275" width="5" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="357" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="362" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="368" y="275" width="4" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="375" y="275" width="2" height="76" fill="#fff" opacity="0.85"/>
-  <rect x="380" y="275" width="3" height="76" fill="#fff" opacity="0.85"/>
+    <text x="146" y="482" text-anchor="middle" class="mono" font-size="8.5" fill="#33505f">HUNTER ASSOCIATION</text>
+    <text x="146" y="498" text-anchor="middle" class="mono" font-size="8.5" fill="#33505f">NOT TRANSFERABLE - HA-2025</text>
+    <text x="146" y="514" text-anchor="middle" class="mono" font-size="8.5" fill="#33505f">ananya1508g@gmail.com</text>
 
-  <!-- Blue info section -->
-  <rect x="30" y="365" width="360" height="185" fill="url(#sb)" stroke="#111" stroke-width="2"/>
-  <rect x="40" y="374" width="340" height="44" rx="3" fill="#fff" stroke="#111" stroke-width="2.5"/>
-  <text x="210" y="403" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="21" font-weight="900" fill="#111" letter-spacing="1">Ananya Singh</text>
-  <text x="44" y="432" font-family="Courier New,monospace" font-size="10.5" font-weight="bold" fill="#111">LICENSE NO.  :  HA-2025-AIML-0815</text>
-  <text x="44" y="450" font-family="Courier New,monospace" font-size="10.5" font-weight="bold" fill="#111">NEN TYPE     :  Enhancement - Conjuration</text>
-  <text x="44" y="468" font-family="Courier New,monospace" font-size="10.5" font-weight="bold" fill="#111">SPECIALITY   :  AI / ML - Computer Vision</text>
-  <text x="44" y="486" font-family="Courier New,monospace" font-size="10.5" font-weight="bold" fill="#111">INSTITUTION  :  UPES - B.Tech CSE (AIML)</text>
-  <text x="44" y="504" font-family="Courier New,monospace" font-size="10.5" font-weight="bold" fill="#111">RANK         :  ** DOUBLE-STAR HUNTER</text>
-  <text x="44" y="522" font-family="Courier New,monospace" font-size="10.5" font-weight="bold" fill="#111">STATUS       :  CERTIFIED - ACTIVE 2025</text>
-  <rect x="12" y="526" width="408" height="34" rx="18" fill="#111"/>
-  <text x="216" y="547" text-anchor="middle" font-family="Courier New" font-size="6.5" fill="#444" letter-spacing="3">ISSUED BY HUNTER ASSOCIATION - NOT TRANSFERABLE - HA-2025</text>
-
-  <!-- BACK CARD -->
-  <rect x="500" y="16" width="408" height="548" rx="18" fill="#000" opacity="0.4" filter="url(#cs)"/>
-  <rect x="496" y="12" width="408" height="548" rx="18" fill="url(#sb)"/>
-  <rect x="496" y="12" width="408" height="548" rx="18" fill="none" stroke="#777" stroke-width="4"/>
-  <rect x="506" y="22" width="388" height="528" rx="12" fill="none" stroke="#fff" stroke-width="2"/>
-
-  <!-- Magnetic strip -->
-  <rect x="770" y="12" width="134" height="548" rx="18" fill="#1a1a1a"/>
-  <rect x="773" y="12" width="10" height="548" fill="#fff" opacity="0.03"/>
-  <rect x="891" y="12" width="8" height="548" fill="#000" opacity="0.2"/>
-
-  <!-- Skills -->
-  <text x="634" y="52" text-anchor="middle" font-family="Courier New" font-size="8.5" fill="#555" letter-spacing="3" font-weight="bold">CERTIFIED ABILITIES</text>
-  <g font-family="Arial Black,sans-serif" font-size="11" font-weight="900" fill="#111">
-    <rect x="512" y="62" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="75">PYTHON</text>
-    <rect x="512" y="90" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="103">DEEP LEARNING</text>
-    <rect x="512" y="118" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="131">COMPUTER VISION</text>
-    <rect x="512" y="146" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="159">GENERATIVE AI</text>
-    <rect x="512" y="174" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="187">NLP</text>
-    <rect x="512" y="202" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="215">TENSORFLOW - PYTORCH</text>
-    <rect x="512" y="230" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="243">GAN / LSTM / CNN</text>
-    <rect x="512" y="258" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="271">YOLOv5 - OPENCV</text>
-    <rect x="512" y="286" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="299">MLOps - AWS - LLM</text>
-    <rect x="512" y="314" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="327">PYSPARK - SQL</text>
-    <rect x="512" y="342" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="355">DATA SCIENCE</text>
-    <rect x="512" y="370" width="16" height="16" rx="2" fill="none" stroke="#111" stroke-width="2.5"/>
-    <text x="536" y="383">STABLE DIFFUSION</text>
+    <rect class="gloss" x="-180" y="-100" width="140" height="760" fill="url(#glossg)" style="mix-blend-mode:screen;animation-delay:-2.5s"/>
   </g>
-  <text x="634" y="450" text-anchor="middle" font-family="Courier New" font-size="8" fill="#555">HUNTER ASSOCIATION</text>
-  <text x="634" y="466" text-anchor="middle" font-family="Courier New" font-size="8" fill="#555">NOT TRANSFERABLE - HA-2025</text>
-  <text x="634" y="482" text-anchor="middle" font-family="Courier New" font-size="8" fill="#555">ananya1508g@gmail.com</text>
+  <rect width="420" height="560" rx="22" fill="none" stroke="#555" stroke-width="4"/>
+  <rect x="7" y="7" width="406" height="546" rx="16" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>
+</g></g>
 </svg>
