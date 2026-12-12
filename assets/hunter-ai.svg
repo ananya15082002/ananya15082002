@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-label="Hunter x AI">
+<style>
+  .w { font: 900 78px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; letter-spacing: 10px; }
+  .x { font: 300 54px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #5c5c5c; }
+  .tag { font: 600 12px 'JetBrains Mono', Consolas, monospace; fill: #5c5c5c; letter-spacing: 6px; }
+  .shine { animation: shine 4s ease-in-out infinite; }
+  .blink { animation: blink 1.2s steps(2) infinite; }
+  @keyframes shine { 0%,100% { opacity: .75; } 50% { opacity: 1; } }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#777"/><stop offset=".5" stop-color="#f2f2f2"/><stop offset="1" stop-color="#777"/>
+  </linearGradient>
+</defs>
+<line x1="40" y1="30" x2="860" y2="30" stroke="#2a2a2a"/>
+<line x1="40" y1="122" x2="860" y2="122" stroke="#2a2a2a"/>
+<g class="shine">
+  <text x="555" y="100" text-anchor="end" class="w" fill="url(#g)">HUNTER</text>
+  <text x="600" y="94" text-anchor="middle" class="x">×</text>
+  <text x="640" y="100" class="w" fill="url(#g)">AI</text>
+</g>
+<text x="450" y="142" text-anchor="middle" class="tag">NEN · ENHANCEMENT · CONJURATION<tspan class="blink" fill="#cccccc"> _</tspan></text>
+</svg>
