@@ -152,11 +152,11 @@
 
 ---
 
-## 🎵 Now Playing
+## 🎵 On Repeat
 
 <p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kfga6zvc71w6lm8qytjvpysik&cover_image=true&theme=spotify-embed&show_offline=false&background_color=111111&interchange=false&bar_color=888888&bar_color_cover=false" />
+  <a href="https://music.apple.com/in/playlist/favourite-songs/pl.u-qpUdX0qrll">
+    <img src="./assets/apple-music.svg" width="98%" alt="Favourite Songs on Apple Music" />
   </a>
 </p>
 
