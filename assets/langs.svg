@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="285" viewBox="0 0 495 285" role="img" aria-label="NEN AFFINITY">
+<style>
+  .t { font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #cccccc; letter-spacing: 3px; }
+  .sub { font: 600 10px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #5c5c5c; letter-spacing: 2px; }
+  .lbl { font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #aaaaaa; }
+  .val { font: 700 13px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #e6e6e6; }
+  .big { font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #e6e6e6; }
+  .tiny { font: 500 10px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #5c5c5c; }
+  .fade { opacity: 0; animation: fade .6s ease forwards; }
+  .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s ease-out forwards; }
+  .rise { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); animation: rise .8s ease-out forwards; }
+  .glow { animation: glow 2.4s ease-in-out infinite; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes rise { to { transform: scaleY(1); } }
+  @keyframes glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111111"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#555"/><stop offset="1" stop-color="#cccccc"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cccccc" stop-opacity=".35"/><stop offset="1" stop-color="#cccccc" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="494" height="284" rx="12" fill="url(#bg)" stroke="#2a2a2a"/>
+<path d="M14 14 h18 M14 14 v18 M481 271 h-18 M481 271 v-18" stroke="#5c5c5c" stroke-width="1.5" fill="none"/>
+<text x="24" y="38" class="t">NEN AFFINITY</text><text x="471" y="34" text-anchor="end" class="sub">TOP LANGUAGES</text>
+<line x1="24" y1="50" x2="471" y2="50" stroke="#2a2a2a"/>
+<g class="fade" style="animation-delay:0.00s"><circle cx="30" cy="78" r="5" fill="#DA5B0B"/><text x="44" y="82" class="lbl">Jupyter Notebook</text><text x="471" y="82" text-anchor="end" class="val">83.7%</text><rect x="185" y="73" width="220" height="8" rx="4" fill="#2a2a2a"/><rect x="185" y="73" width="184.2" height="8" rx="4" fill="url(#bar)" class="grow" style="animation-delay:0.20s"/></g>
+<g class="fade" style="animation-delay:0.12s"><circle cx="30" cy="110" r="5" fill="#e34c26"/><text x="44" y="114" class="lbl">HTML</text><text x="471" y="114" text-anchor="end" class="val">5.8%</text><rect x="185" y="105" width="220" height="8" rx="4" fill="#2a2a2a"/><rect x="185" y="105" width="12.8" height="8" rx="4" fill="url(#bar)" class="grow" style="animation-delay:0.32s"/></g>
+<g class="fade" style="animation-delay:0.24s"><circle cx="30" cy="142" r="5" fill="#3178c6"/><text x="44" y="146" class="lbl">TypeScript</text><text x="471" y="146" text-anchor="end" class="val">4.5%</text><rect x="185" y="137" width="220" height="8" rx="4" fill="#2a2a2a"/><rect x="185" y="137" width="10.0" height="8" rx="4" fill="url(#bar)" class="grow" style="animation-delay:0.44s"/></g>
+<g class="fade" style="animation-delay:0.36s"><circle cx="30" cy="174" r="5" fill="#663399"/><text x="44" y="178" class="lbl">CSS</text><text x="471" y="178" text-anchor="end" class="val">4.4%</text><rect x="185" y="169" width="220" height="8" rx="4" fill="#2a2a2a"/><rect x="185" y="169" width="9.6" height="8" rx="4" fill="url(#bar)" class="grow" style="animation-delay:0.56s"/></g>
+<g class="fade" style="animation-delay:0.48s"><circle cx="30" cy="206" r="5" fill="#3572A5"/><text x="44" y="210" class="lbl">Python</text><text x="471" y="210" text-anchor="end" class="val">1.1%</text><rect x="185" y="201" width="220" height="8" rx="4" fill="#2a2a2a"/><rect x="185" y="201" width="4.0" height="8" rx="4" fill="url(#bar)" class="grow" style="animation-delay:0.68s"/></g>
+<g class="fade" style="animation-delay:0.60s"><circle cx="30" cy="238" r="5" fill="#b07219"/><text x="44" y="242" class="lbl">Java</text><text x="471" y="242" text-anchor="end" class="val">0.5%</text><rect x="185" y="233" width="220" height="8" rx="4" fill="#2a2a2a"/><rect x="185" y="233" width="4.0" height="8" rx="4" fill="url(#bar)" class="grow" style="animation-delay:0.80s"/></g>
+</svg>

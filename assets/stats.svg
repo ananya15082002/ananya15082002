@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="285" viewBox="0 0 495 285" role="img" aria-label="HUNTER STATS">
+<style>
+  .t { font: 700 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #cccccc; letter-spacing: 3px; }
+  .sub { font: 600 10px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #5c5c5c; letter-spacing: 2px; }
+  .lbl { font: 600 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #aaaaaa; }
+  .val { font: 700 13px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #e6e6e6; }
+  .big { font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #e6e6e6; }
+  .tiny { font: 500 10px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #5c5c5c; }
+  .fade { opacity: 0; animation: fade .6s ease forwards; }
+  .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s ease-out forwards; }
+  .rise { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); animation: rise .8s ease-out forwards; }
+  .glow { animation: glow 2.4s ease-in-out infinite; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes rise { to { transform: scaleY(1); } }
+  @keyframes glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111111"/><stop offset="1" stop-color="#0b0b0b"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#555"/><stop offset="1" stop-color="#cccccc"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cccccc" stop-opacity=".35"/><stop offset="1" stop-color="#cccccc" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="494" height="284" rx="12" fill="url(#bg)" stroke="#2a2a2a"/>
+<path d="M14 14 h18 M14 14 v18 M481 271 h-18 M481 271 v-18" stroke="#5c5c5c" stroke-width="1.5" fill="none"/>
+<text x="24" y="38" class="t">HUNTER STATS</text><text x="471" y="34" text-anchor="end" class="sub">@ananya15082002</text>
+<line x1="24" y1="50" x2="471" y2="50" stroke="#2a2a2a"/>
+<g class="fade" style="animation-delay:0.00s"><rect x="24" y="68" width="4" height="14" rx="2" fill="#cccccc"/><text x="38" y="80" class="lbl">Contributions (last year)</text><text x="300" y="80" text-anchor="end" class="val">429</text></g>
+<g class="fade" style="animation-delay:0.12s"><rect x="24" y="95" width="4" height="14" rx="2" fill="#cccccc"/><text x="38" y="107" class="lbl">Commits (last year)</text><text x="300" y="107" text-anchor="end" class="val">423</text></g>
+<g class="fade" style="animation-delay:0.24s"><rect x="24" y="122" width="4" height="14" rx="2" fill="#cccccc"/><text x="38" y="134" class="lbl">Public repositories</text><text x="300" y="134" text-anchor="end" class="val">25</text></g>
+<g class="fade" style="animation-delay:0.36s"><rect x="24" y="149" width="4" height="14" rx="2" fill="#cccccc"/><text x="38" y="161" class="lbl">Pull requests</text><text x="300" y="161" text-anchor="end" class="val">5</text></g>
+<g class="fade" style="animation-delay:0.48s"><rect x="24" y="176" width="4" height="14" rx="2" fill="#cccccc"/><text x="38" y="188" class="lbl">Issues</text><text x="300" y="188" text-anchor="end" class="val">0</text></g>
+<g class="fade" style="animation-delay:0.60s"><rect x="24" y="203" width="4" height="14" rx="2" fill="#cccccc"/><text x="38" y="215" class="lbl">Stars earned</text><text x="300" y="215" text-anchor="end" class="val">17</text></g>
+<g class="fade" style="animation-delay:0.72s"><rect x="24" y="230" width="4" height="14" rx="2" fill="#cccccc"/><text x="38" y="242" class="lbl">Companions (followers)</text><text x="300" y="242" text-anchor="end" class="val">13</text></g>
+<g transform="translate(400 150)" class="fade" style="animation-delay:.3s">
+<circle r="52" fill="none" stroke="#2a2a2a" stroke-width="8"/>
+<circle r="52" fill="none" stroke="#cccccc" stroke-width="8" stroke-linecap="round" stroke-dasharray="294.1 326.7" transform="rotate(-90)" class="glow"/>
+<text y="4" text-anchor="middle" class="big">43</text>
+<text y="26" text-anchor="middle" class="tiny">NEN LEVEL</text></g>
+</svg>
