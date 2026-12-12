@@ -24,7 +24,7 @@
 <path d="M14 14 h18 M14 14 v18 M806 176 h-18 M806 176 v-18" stroke="#5c5c5c" stroke-width="1.5" fill="none"/>
 <text x="24" y="38" class="t">TRAINING STREAK</text><text x="796" y="34" text-anchor="end" class="sub">UPDATED DAILY</text>
 <line x1="24" y1="50" x2="796" y2="50" stroke="#2a2a2a"/>
-<g class="fade" style="animation-delay:0.00s"><text x="140" y="112" text-anchor="middle" class="big">429</text><text x="140" y="140" text-anchor="middle" class="t" style="font-size:11px">TOTAL TRAINING</text><text x="140" y="158" text-anchor="middle" class="tiny">contributions this year</text></g>
+<g class="fade" style="animation-delay:0.00s"><text x="140" y="112" text-anchor="middle" class="big">435</text><text x="140" y="140" text-anchor="middle" class="t" style="font-size:11px">TOTAL TRAINING</text><text x="140" y="158" text-anchor="middle" class="tiny">contributions this year</text></g>
 <g class="fade" style="animation-delay:0.15s"><text x="410" y="112" text-anchor="middle" class="big">1</text><text x="410" y="140" text-anchor="middle" class="t" style="font-size:11px">CURRENT STREAK</text><text x="410" y="158" text-anchor="middle" class="tiny">days in a row</text></g>
 <line x1="275" y1="80" x2="275" y2="160" stroke="#2a2a2a"/>
 <g class="fade" style="animation-delay:0.30s"><text x="680" y="112" text-anchor="middle" class="big">5</text><text x="680" y="140" text-anchor="middle" class="t" style="font-size:11px">LONGEST STREAK</text><text x="680" y="158" text-anchor="middle" class="tiny">days in the last year</text></g>
