@@ -30,6 +30,10 @@ jobs:
           OUT_DIR: assets
         run: python3 .github/scripts/hunter_cards.py
 
+      - name: Update Apple Music Card
+        continue-on-error: true
+        run: python3 .github/scripts/apple_music_card.py
+
       - name: Generate 3D Contribution Calendar
         uses: yoshi389111/github-profile-3d-contrib@0.7.1
         continue-on-error: true
