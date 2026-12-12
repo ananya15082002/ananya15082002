@@ -45,7 +45,7 @@
 ## 🪪 Hunter License
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ananya15082002/ananya15082002/main/hunter_license.svg" width="860" alt="Hunter License — Ananya Singh" />
+  <img src="./hunter_license.svg" width="860" alt="Hunter License — Ananya Singh" />
 </p>
 
 ---
@@ -76,7 +76,7 @@
 ## 🗺️ Experience Arc
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ananya15082002/ananya15082002/main/experience.svg" width="800" alt="Experience Arc" />
+  <img src="./experience.svg" width="800" alt="Experience Arc" />
 </p>
 
 ---
@@ -135,7 +135,7 @@
 ## 🏆 Hall of Victories
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ananya15082002/ananya15082002/main/victories.svg" width="800" alt="Hall of Victories" />
+  <img src="./victories.svg" width="800" alt="Hall of Victories" />
 </p>
 
 ---
@@ -143,16 +143,20 @@
 ## 📊 GitHub Power Level
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ananya15082002&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=111111&title_color=cccccc&text_color=aaaaaa&icon_color=888888&ring_color=888888&hide_border=true" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya15082002&layout=compact&langs_count=8&bg_color=111111&title_color=cccccc&text_color=aaaaaa&hide_border=true" height="170" alt="Top languages" />
+  <img src="./assets/stats.svg" width="49%" alt="Hunter stats" />
+  <img src="./assets/langs.svg" width="49%" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ananya15082002&theme=dark&hide_border=true&background=111111&ring=888888&fire=cccccc&currStreakLabel=aaaaaa&sideLabels=888888&dates=555555" width="72%" alt="GitHub streak" />
+  <img src="./assets/streak.svg" width="98%" alt="Training streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ananya15082002&bg_color=111111&color=aaaaaa&line=888888&point=cccccc&area=true&area_color=444444&hide_border=true" width="95%" alt="Contribution graph" />
+  <img src="./assets/activity.svg" width="98%" alt="Last 30 days of contributions" />
+</p>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="98%" alt="3D contribution calendar" />
 </p>
 
 ---
@@ -170,7 +174,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ananya15082002/ananya15082002/main/snake.svg" alt="Contribution Snake" />
+  <img src="./snake.svg" width="98%" alt="Contribution Snake" />
 </p>
 
 ---

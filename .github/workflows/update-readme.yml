@@ -6,26 +6,41 @@ on:
   schedule:
     - cron: "0 0 * * *"  # Runs every day at midnight UTC
 
+permissions:
+  contents: write
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Generate Contribution Snake
         uses: Platane/snk@v3
         with:
           github_user_name: ananya15082002
-          outputs: snake.svg
+          outputs: |
+            snake.svg?palette=github-dark&color_snake=#cccccc&color_dots=#161616,#333333,#5c5c5c,#8a8a8a,#cccccc
 
-      - name: Check if snake.svg was created
-        run: ls -R || echo "File not found"
+      - name: Generate Hunter Cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ananya15082002
+          OUT_DIR: assets
+        run: python3 .github/scripts/hunter_cards.py
 
-      - name: Commit and Push the SVG
+      - name: Generate 3D Contribution Calendar
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ananya15082002
+
+      - name: Commit and Push
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git add snake.svg || echo "No changes to commit"
-          git commit -m "Updated Contribution Snake" || echo "No new changes"
+          for p in snake.svg assets profile-3d-contrib; do if [ -e "$p" ]; then git add "$p"; fi; done
+          git commit -m "Update profile cards" || echo "No new changes"
           git push || echo "No new changes to push"
